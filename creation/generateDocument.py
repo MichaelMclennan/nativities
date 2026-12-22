@@ -7,10 +7,11 @@ data = pd.read_csv("data.csv")
 qmd_content = r"""---
 title: ""
 format: pdf
-output-file: NativityCatalog.pdf
+output-file: NativityCatalog
 author: "Denise Daniel"
 fontsize: 14pt
 line-spacing: 2
+font-family: "arial"
 ---
 
 \thispagestyle{empty}
@@ -62,6 +63,7 @@ for i in range(nativity_count):
 **Material(s):** {materials}
 
 {notes}
+
 """
 
  # Track missing data

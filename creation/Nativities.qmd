@@ -1,10 +1,11 @@
 ---
 title: ""
 format: pdf
-output-file: NativityCatalog.pdf
+output-file: NativityCatalog
 author: "Denise Daniel"
 fontsize: 14pt
 line-spacing: 2
+font-family: "arial"
 ---
 
 \thispagestyle{empty}
@@ -37,6 +38,7 @@ line-spacing: 2
 
 
 
+
 # Mexican Nativity
 
 ![](photos/Natvity_ - 2.jpeg)
@@ -49,9 +51,10 @@ line-spacing: 2
 
 **Purchaser:** Daniel Family
 
-**Material(s):** clay
+**Material(s):** Clay
 
-chosen from a gift shop display in the Cancun airport
+Chosen from a gift shop display in the Cancun airport
+
 
 # Krönberg Nativity
 
@@ -65,9 +68,10 @@ chosen from a gift shop display in the Cancun airport
 
 **Purchaser:** Denise
 
-**Material(s):** porcelain/ceramic
+**Material(s):** Porcelain/ceramic
 
-purchased at Christmas market in Krönberg Castle
+Purchased at Christmas market in Krönberg Castle
+
 
 # Duomo Nativity
 
@@ -81,9 +85,10 @@ purchased at Christmas market in Krönberg Castle
 
 **Purchaser:** Denise
 
-**Material(s):** plastic vinyl
+**Material(s):** Plastic vinyl
 
-purchased at the pop-up gift shop behind the Milano Duomo
+Purchased at the pop-up gift shop behind the Milano Duomo
+
 
 # Amish Nativity
 
@@ -97,9 +102,10 @@ purchased at the pop-up gift shop behind the Milano Duomo
 
 **Purchaser:** Denise & Daniel
 
-**Material(s):** clay
+**Material(s):** Clay
 
 Purchased at the shop adjacent to the Smokehouse BBQ
+
 
 # Ella Dillon Nativity
 
@@ -117,6 +123,7 @@ Purchased at the shop adjacent to the Smokehouse BBQ
 
 Made by the daughter of my MTC companion: Lori Bingham Dillon
 
+
 # Israel #1
 
 ![](photos/Natvity_ - 7.jpeg)
@@ -133,6 +140,7 @@ Made by the daughter of my MTC companion: Lori Bingham Dillon
 
 Purchased on HEFY trip to Israel 
 
+
 # Rescued Nativity
 
 ![](photos/Natvity_ - 8.jpeg)
@@ -143,11 +151,12 @@ Purchased on HEFY trip to Israel
 
 **Year:** 2022
 
-**Purchaser:** not purchased
+**Purchaser:** Not purchased
 
-**Material(s):** resin
+**Material(s):** Resin
 
 Rescued from a bag of donations from Marguerite Mozilla, Christine Herron's mom
+
 
 # Dresden Handmade
 
@@ -163,7 +172,8 @@ Rescued from a bag of donations from Marguerite Mozilla, Christine Herron's mom
 
 **Material(s):** Wood
 
-purchased at the Christmas market in Dresden, Germany on a trip with Aunt Sputter. Bought from the carver.
+Purchased at the Christmas market in Dresden, Germany on a trip with Aunt Sputter. Bought from the carver.
+
 
 # Belize Nativity
 
@@ -177,9 +187,10 @@ purchased at the Christmas market in Dresden, Germany on a trip with Aunt Sputte
 
 **Purchaser:** Caroline
 
-**Material(s):** hand-painted clay and native fabric
+**Material(s):** Hand-painted clay and native fabric
 
 Caroline purchased on an HEFY trip to Belize
+
 
 # Egyptian Nativity
 
@@ -193,9 +204,10 @@ Caroline purchased on an HEFY trip to Belize
 
 **Purchaser:** Denise
 
-**Material(s):** camel bone
+**Material(s):** Camel bone
 
-purchased in a small shop on the same road as the church where many claim the family of Jesus lived when they fled the decree of Herod
+Purchased in a small shop on the same road as the church where many claim the family of Jesus lived when they fled the decree of Herod
+
 
 # Lake Como Simple Nativity
 
@@ -209,9 +221,10 @@ purchased in a small shop on the same road as the church where many claim the fa
 
 **Purchaser:** Denise
 
-**Material(s):** plastic
+**Material(s):** Plastic
 
-purchased at the Christmas market in Como, Italy on a trip with Darla, Debbie and Jill
+Purchased at the Christmas market in Como, Italy on a trip with Darla, Debbie and Jill
+
 
 # Balinese Nativity
 
@@ -225,7 +238,8 @@ purchased at the Christmas market in Como, Italy on a trip with Darla, Debbie an
 
 **Purchaser:** Denise
 
-**Material(s):** cow bone
+**Material(s):** Cow bone
+
 
 
 
@@ -241,9 +255,10 @@ purchased at the Christmas market in Como, Italy on a trip with Darla, Debbie an
 
 **Purchaser:** Denise
 
-**Material(s):** ceramic
+**Material(s):** Ceramic
 
-purchased on a Christmas markets trip with Darla, Debbie, and Jill
+Purchased on a Christmas markets trip with Darla, Debbie, and Jill
+
 
 # Sagrada Familia Nativity
 
@@ -259,7 +274,8 @@ purchased on a Christmas markets trip with Darla, Debbie, and Jill
 
 **Material(s):** Stainless and pewter
 
-purchased at the gift shop of the Sagrada Familia
+Purchased at the gift shop of the Sagrada Familia
+
 
 # African Nativity
 
@@ -273,9 +289,10 @@ purchased at the gift shop of the Sagrada Familia
 
 **Purchaser:** Debbie
 
-**Material(s):** wood
+**Material(s):** Wood
 
-purchased as a gift from Debbie and Matthew on a trip to Africa
+Purchased as a gift from Debbie and Matthew on a trip to Africa
+
 
 # Kutztown Nativity
 
@@ -289,9 +306,10 @@ purchased as a gift from Debbie and Matthew on a trip to Africa
 
 **Purchaser:** Daniel Children
 
-**Material(s):** unfinished wood
+**Material(s):** Unfinished wood
 
-purchased by the Daniel kids at the Kutztown Fair on a trip there with the Feldman Family
+Purchased by the Daniel kids at the Kutztown Fair on a trip there with the Feldman Family
+
 
 # Finnish Nativity
 
@@ -305,9 +323,10 @@ purchased by the Daniel kids at the Kutztown Fair on a trip there with the Feldm
 
 **Purchaser:** Denise
 
-**Material(s):** wood and amber
+**Material(s):** Wood and amber
 
-purchased on the street of the church in the cave during our Baltic cruise
+Purchased on the street of the church in the cave during our Baltic cruise
+
 
 # Schoenbrünn Castle Nativity 
 
@@ -321,9 +340,10 @@ purchased on the street of the church in the cave during our Baltic cruise
 
 **Purchaser:** Denise
 
-**Material(s):** beeswax
+**Material(s):** Beeswax
 
-purchased on a Christmas market trip with Darla and Debbie
+Purchased on a Christmas market trip with Darla and Debbie
+
 
 # Unknown Name
 
@@ -341,6 +361,7 @@ purchased on a Christmas market trip with Darla and Debbie
 
 
 
+
 # Costa Rican Nativity
 
 ![](photos/Natvity_ - 21.jpeg)
@@ -353,9 +374,10 @@ purchased on a Christmas market trip with Darla and Debbie
 
 **Purchaser:** Eliza & John
 
-**Material(s):** hand-painted wood and clay
+**Material(s):** Hand-painted wood and clay
 
-purchased on the Spanish language trip to Costa Rica
+Purchased on the Spanish language trip to Costa Rica
+
 
 # Palestinian Nativity
 
@@ -373,6 +395,7 @@ purchased on the Spanish language trip to Costa Rica
 
 Eliza purchased in Bethlehem on and HXP trip. Unique because it's made in Palestine.
 
+
 # Taiwanese Nativity
 
 ![](photos/Natvity_ - 23.jpeg)
@@ -385,9 +408,10 @@ Eliza purchased in Bethlehem on and HXP trip. Unique because it's made in Palest
 
 **Purchaser:** Rachel
 
-**Material(s):** hand-painted ceramic
+**Material(s):** Hand-painted ceramic
 
 Purchased on Rachel's mission in Taichung, Taiwan
+
 
 # Tiny Nativity
 
@@ -401,9 +425,10 @@ Purchased on Rachel's mission in Taichung, Taiwan
 
 **Purchaser:** Caroline
 
-**Material(s):** plastic
+**Material(s):** Plastic
 
-purchased on a Spanish language trip to Puerto Rico
+Purchased on a Spanish language trip to Puerto Rico
+
 
 # Bricks Nativity
 
@@ -417,9 +442,10 @@ purchased on a Spanish language trip to Puerto Rico
 
 **Purchaser:** Dianne Daniel
 
-**Material(s):** plastic lego knock-off bricks
+**Material(s):** Plastic lego knock-off bricks
 
-gift to the family from grandma Dianne
+Gift to the family from grandma Dianne
+
 
 # Eliza Felting Nativity
 
@@ -433,9 +459,10 @@ gift to the family from grandma Dianne
 
 **Purchaser:** Eliza
 
-**Material(s):** felt, yarn, pipe cleaner
+**Material(s):** Felt, yarn, pipe cleaner
 
-handmade by Eliza for Christmas 2023
+Handmade by Eliza for Christmas 2023
+
 
 # Vanuatu Nativity
 
@@ -449,9 +476,10 @@ handmade by Eliza for Christmas 2023
 
 **Purchaser:** Eliza & John
 
-**Material(s):** wood
+**Material(s):** Wood
 
-purchased as Christmas gift 2024
+Purchased as Christmas gift 2024
+
 
 # Antiguan Nativity
 
@@ -465,9 +493,10 @@ purchased as Christmas gift 2024
 
 **Purchaser:** Denise
 
-**Material(s):** clay, wood, coconut
+**Material(s):** Clay, wood, coconut
 
-purchased on a family Christmas trip to Antigua
+Purchased on a family Christmas trip to Antigua
+
 
 # Salt Lake Nativity
 
@@ -481,9 +510,10 @@ purchased on a family Christmas trip to Antigua
 
 **Purchaser:** Rachel & Michael
 
-**Material(s):** wood
+**Material(s):** Wood
 
-purchased for Christmas 2024
+Purchased for Christmas 2024
+
 
 # Jordanian Nativity
 
@@ -501,6 +531,7 @@ purchased for Christmas 2024
 
 Purchased at a roadside market halfway between Amman and Petra
 
+
 # Spanish Nativity
 
 ![](photos/Natvity_ - 31.jpeg)
@@ -517,6 +548,7 @@ Purchased at a roadside market halfway between Amman and Petra
 
 Caroline purchased on her CRN choir trip to Spain and Portugal
 
+
 # Alaskan Nativity
 
 ![](photos/Natvity_ - 32.jpeg)
@@ -529,9 +561,10 @@ Caroline purchased on her CRN choir trip to Spain and Portugal
 
 **Purchaser:** John & Eliza
 
-**Material(s):** wood
+**Material(s):** Wood
 
-hand carved in Rupert, Idaho, but purchased in Alaska
+Hand carved in Rupert, Idaho, but purchased in Alaska
+
 
 # Ecuadorian Nativity
 
@@ -545,9 +578,10 @@ hand carved in Rupert, Idaho, but purchased in Alaska
 
 **Purchaser:** Rachel
 
-**Material(s):** plastic
+**Material(s):** Plastic
 
 Rachel purchased on her HEFY trip to Equador
+
 
 # Tiny Italian Nativity
 
@@ -561,9 +595,10 @@ Rachel purchased on her HEFY trip to Equador
 
 **Purchaser:** Rachel
 
-**Material(s):** wood and metal
+**Material(s):** Wood and metal
 
 Rachel purchased on her study abroad trip
+
 
 # French Nativity
 
@@ -577,9 +612,10 @@ Rachel purchased on her study abroad trip
 
 **Purchaser:** Denise
 
-**Material(s):** wood
+**Material(s):** Wood
 
 Purchased from the carver at the Strasbourg Christmas market
+
 
 # German Music Box
 
@@ -595,7 +631,8 @@ Purchased from the carver at the Strasbourg Christmas market
 
 **Material(s):** Carved wood with musical mechanism
 
-purchased on the first Christmas markets trip with Debbie in Nuremberg
+Purchased on the first Christmas markets trip with Debbie in Nuremberg
+
 
 # Puzzle Nativity
 
@@ -609,9 +646,10 @@ purchased on the first Christmas markets trip with Debbie in Nuremberg
 
 **Purchaser:** Denise
 
-**Material(s):** wood
+**Material(s):** Wood
 
 Purchased at the Stuttgart Christmas market on the trip with Darla and Debbie
+
 
 # Peruvian Nativity
 
@@ -625,9 +663,10 @@ Purchased at the Stuttgart Christmas market on the trip with Darla and Debbie
 
 **Purchaser:** Eliza and John
 
-**Material(s):** hand-painted clay
+**Material(s):** Hand-painted clay
 
 Purchased on the Spanish Language trip to Peru
+
 
 # Aruban Nativity
 
@@ -641,9 +680,10 @@ Purchased on the Spanish Language trip to Peru
 
 **Purchaser:** Denise & Daniel
 
-**Material(s):** hand-painted wood
+**Material(s):** Hand-painted wood
 
-purchased on a trip to Aruba with Josh & Marina
+Purchased on a trip to Aruba with Josh & Marina
+
 
 # Baltic Nativity
 
@@ -657,9 +697,10 @@ purchased on a trip to Aruba with Josh & Marina
 
 **Purchaser:** Denise
 
-**Material(s):** wood and felt
+**Material(s):** Wood and felt
 
-purchased on cruise in the Baltic
+Purchased on cruise in the Baltic
+
 
 # Candle Tower Nativity
 
@@ -673,9 +714,10 @@ purchased on cruise in the Baltic
 
 **Purchaser:** Denise
 
-**Material(s):** wood
+**Material(s):** Wood
 
-purchased for Emma on the Christmas market trip with Darla and Debbie
+Purchased for Emma on the Christmas market trip with Darla and Debbie
+
 
 # Mismatched Nativity
 
@@ -689,9 +731,10 @@ purchased for Emma on the Christmas market trip with Darla and Debbie
 
 **Purchaser:** Denise
 
-**Material(s):** mixed
+**Material(s):** Mixed
 
 Based on book also pictured. Several were purchased for Secret Santa giving that year
+
 
 # Real Fauna Nativity
 
@@ -705,9 +748,10 @@ Based on book also pictured. Several were purchased for Secret Santa giving that
 
 **Purchaser:** Denise
 
-**Material(s):** mixed materials
+**Material(s):** Mixed materials
 
-purchased on first Christmas market trip with Debbie
+Purchased on first Christmas market trip with Debbie
+
 
 # Bear Nativity
 
@@ -721,9 +765,10 @@ purchased on first Christmas market trip with Debbie
 
 **Purchaser:** Eliza
 
-**Material(s):** wood
+**Material(s):** Wood
 
-purchased on HXP trip to Appalachia and the Outer Banks
+Purchased on HXP trip to Appalachia and the Outer Banks
+
 
 # Hawaiian Nativity
 
@@ -737,9 +782,10 @@ purchased on HXP trip to Appalachia and the Outer Banks
 
 **Purchaser:** Denise
 
-**Material(s):** wood
+**Material(s):** Wood
 
-purchased on Thanksgiving trip to Oahu
+Purchased on Thanksgiving trip to Oahu
+
 
 # Canadian Nativity
 
@@ -753,9 +799,10 @@ purchased on Thanksgiving trip to Oahu
 
 **Purchaser:** Denise & Daniel
 
-**Material(s):** ceramic
+**Material(s):** Ceramic
 
-purchased on Daniel's 50th birthday trip to Quebec
+Purchased on Daniel's 50th birthday trip to Quebec
+
 
 # Israel #2
 
@@ -771,7 +818,8 @@ purchased on Daniel's 50th birthday trip to Quebec
 
 **Material(s):** Olive wood
 
-purchased by Eliza for mom on an HXP trip
+Purchased by Eliza for mom on an HXP trip
+
 
 # Toddler Jesus
 
@@ -785,9 +833,10 @@ purchased by Eliza for mom on an HXP trip
 
 **Purchaser:** Denise
 
-**Material(s):** wood
+**Material(s):** Wood
 
-purchased on Christmas markets trip with Darla, Debbie, and Jill
+Purchased on Christmas markets trip with Darla, Debbie, and Jill
+
 
 # Kokeshi Nativity
 
@@ -801,9 +850,10 @@ purchased on Christmas markets trip with Darla, Debbie, and Jill
 
 **Purchaser:** Daniel
 
-**Material(s):** hand-painted wood
+**Material(s):** Hand-painted wood
 
 Christmas gift from Daniel to Denise; designed by Danish artist in Japanese style
+
 
 # Small Deseret Book Nativity
 
@@ -817,9 +867,10 @@ Christmas gift from Daniel to Denise; designed by Danish artist in Japanese styl
 
 **Purchaser:** Denise
 
-**Material(s):** ceramic
+**Material(s):** Ceramic
 
-purchased for children to start their own collections
+Purchased for children to start their own collections
+
 
 # Glass Nativity
 
@@ -833,9 +884,10 @@ purchased for children to start their own collections
 
 **Purchaser:** Lena Sturgeon Farnsworth
 
-**Material(s):** glass
+**Material(s):** Glass
 
-gift from Denise's grandparents, circa Christmas 2000
+Gift from Denise's grandparents, circa Christmas 2000
+
 
 # Children's Nativity
 
@@ -849,9 +901,10 @@ gift from Denise's grandparents, circa Christmas 2000
 
 **Purchaser:** Denise
 
-**Material(s):** ceramic
+**Material(s):** Ceramic
 
-purchased our first year in PA
+Purchased our first year in PA
+
 
 # Swiss Chalet Nativity
 
@@ -865,9 +918,10 @@ purchased our first year in PA
 
 **Purchaser:** Denise
 
-**Material(s):** wood
+**Material(s):** Wood
 
-purchased from the carver at the Christmas market in Luzern 
+Purchased from the carver at the Christmas market in Luzern 
+
 
 # First Nativity
 
@@ -881,9 +935,10 @@ purchased from the carver at the Christmas market in Luzern
 
 **Purchaser:** Prudence Ann Wood Reeder
 
-**Material(s):** ceramic
+**Material(s):** Ceramic
 
 Christmas gift from Grandma Reeder the first year we were married
+
 
 # Little People Nativity
 
@@ -891,15 +946,16 @@ Christmas gift from Grandma Reeder the first year we were married
 
 \
 
-**Origin:** internet
+**Origin:** Internet
 
 **Year:** 1999
 
 **Purchaser:** Denise
 
-**Material(s):** plastic
+**Material(s):** Plastic
 
-purchased for Emma to play with
+Purchased for Emma to play with
+
 
 # Missing Data Summary
 
