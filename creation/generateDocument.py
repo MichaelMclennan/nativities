@@ -67,9 +67,9 @@ for i in range(nativity_count):
 """
 
  # Track missing data
-    if name == "*****Unknown Name*****":
+    if name == "Unknown Name":
         missing_data_summary.append(f"Nativity {i + 1}: Missing Name")
-    if origin == "******Unknown Origin*****":
+    if origin == "Unknown Origin":
         missing_data_summary.append(f"Nativity {i + 1}: Missing Origin")
     if year == "Unknown Year":
         missing_data_summary.append(f"Nativity {i + 1}: Missing Year")
