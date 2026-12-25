@@ -50,7 +50,7 @@ for i in range(nativity_count):
     qmd_content += f"""
 # {name}
 
-![](photos/Natvity_ - {i + 1}.jpeg)
+![](photos/Nativity_- {i + 1}.jpeg)
 
 \\
 

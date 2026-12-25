@@ -1,10 +1,12 @@
 import csv
 import os
 import re
+import shutil
 import sys
 
-# Default CSV filename (or pass one as an argument: python3 add_nativity.py my_file.csv)
+# Default CSV filename and photo folder (pass CSV path as first argument if different)
 CSV_FILE = sys.argv[1] if len(sys.argv) > 1 else "data.csv"
+PHOTO_DIR = "photos"  # Folder where renamed photos will be saved (use "." for current folder)
 
 FIELDS = [
     "Name",
@@ -24,6 +26,38 @@ def get_next_q_number(header_row):
         if match:
             max_num = max(max_num, int(match.group(1)))
     return max_num + 1
+
+
+def clean_path(raw_path):
+    """Cleans up paths pasted or dragged into a Zsh terminal (removes quotes and backslash escapes)."""
+    path = raw_path.strip()
+    if (path.startswith("'") and path.endswith("'")) or (
+        path.startswith('"') and path.endswith('"')
+    ):
+        path = path[1:-1]
+    # Unescape spaces/characters added when dragging files into Zsh
+    path = re.sub(r"\\(.)", r"\1", path)
+    return os.path.expanduser(path)
+
+
+def prompt_for_photo(entry_num):
+    """Prompts for a photo path, validates it, and returns (source_path, destination_path)."""
+    while True:
+        raw_input = input(
+            "Photo path (drag & drop image here, or press Enter to skip): "
+        ).strip()
+        if not raw_input:
+            return None, None
+
+        src_path = clean_path(raw_input)
+        if not os.path.isfile(src_path):
+            print(f"  File not found: '{src_path}'. Please try again.")
+            continue
+
+        ext = os.path.splitext(src_path)[1].lower() or ".jpg"
+        dest_filename = f"Nativity_- {entry_num}{ext}"
+        dest_path = os.path.join(PHOTO_DIR, dest_filename)
+        return src_path, dest_path
 
 
 def main():
@@ -52,15 +86,28 @@ def main():
         val = input(f"{field}: ").strip()
         new_answers.append(val)
 
+    # Ask for photo
+    src_photo, dest_photo = prompt_for_photo(next_q)
+
     # Preview before saving
     print("\n--- Review New Entry ---")
     for field, val in zip(FIELDS, new_answers):
         print(f"  {field}: {val}")
+    if dest_photo:
+        print(f"  Photo: {src_photo} -> {dest_photo}")
+    else:
+        print("  Photo: (None)")
 
-    confirm = input("\nSave this entry to the CSV? (y/n): ").strip().lower()
+    confirm = input("\nSave this entry? (y/n): ").strip().lower()
     if confirm != "y":
         print("Cancelled. No changes made.")
         return
+
+    # Copy and rename photo if provided
+    if src_photo and dest_photo:
+        os.makedirs(PHOTO_DIR, exist_ok=True)
+        shutil.copy2(src_photo, dest_photo)
+        print(f"Photo saved to '{dest_photo}'")
 
     # Build the 6 new columns for each of the 3 rows
     new_q_headers = [f"Q{next_q}.2_{i}" for i in range(1, 7)]
@@ -74,7 +121,7 @@ def main():
         writer.writerows(rows)
 
     print(
-        f"\nSaved! Added Q{next_q}.2_1 through Q{next_q}.2_6 to '{CSV_FILE}'."
+        f"Saved! Added Q{next_q}.2_1 through Q{next_q}.2_6 to '{CSV_FILE}'."
     )
 
 
