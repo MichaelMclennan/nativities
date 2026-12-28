@@ -345,19 +345,19 @@ Purchased on the street of the church in the cave during our Baltic cruise
 Purchased on a Christmas market trip with Darla and Debbie
 
 
-# Unknown Name
+# Bethlehem Nativity
 
 ![](photos/Nativity_- 20.jpeg)
 
 \
 
-**Origin:** Unknown Origin
+**Origin:** Bethlehem
 
-**Year:** Unknown Year
+**Year:** 2023
 
-**Purchaser:** Unknown Purchaser
+**Purchaser:** Eliza
 
-**Material(s):** Unknown Materials
+**Material(s):** Olive Wood
 
 
 
@@ -957,10 +957,193 @@ Christmas gift from Grandma Reeder the first year we were married
 Purchased for Emma to play with
 
 
+# Curacao
+
+![](photos/Nativity_- 56.jpeg)
+
+\
+
+**Origin:** Curacao
+
+**Year:** 2026
+
+**Purchaser:** Denise
+
+**Material(s):** Clay
+
+Purchased on a sisters cruise in January
+
+
+# Honduras Nativity
+
+![](photos/Nativity_- 57.jpeg)
+
+\
+
+**Origin:** Roatan Honduras
+
+**Year:** 2026
+
+**Purchaser:** Michael and Rachel
+
+**Material(s):** Unkown
+
+
+
+
+# Tomas Nativity
+
+![](photos/Nativity_- 58.jpeg)
+
+\
+
+**Origin:** Tomas Cundick
+
+**Year:** 2025
+
+**Purchaser:** Tomas
+
+**Material(s):** PLA
+
+Tomas made for a Christmas gift the year he and Caroline got engaged
+
+
+# Singapore
+
+![](photos/Nativity_- 59.jpeg)
+
+\
+
+**Origin:** Singapore
+
+**Year:** 2026
+
+**Purchaser:** Denise
+
+**Material(s):** Plaster
+
+Crushed by United, Rrepaired by Michael. Bought at the only Christmas store in Singapore, called Henry Christmas.
+
+
+# Newport Nativity
+
+![](photos/Nativity_- 60.jpeg)
+
+\
+
+**Origin:** Newport, Rhode Island
+
+**Year:** August 2026
+
+**Purchaser:** Denise
+
+**Material(s):** Driftwood
+
+Purchased on a trip with Dad on our return from Caroline and Tomas maine reception.
+
+
+# Cutting Board Nativity
+
+![](photos/Nativity_- 61.jpeg)
+
+\
+
+**Origin:** Jill Ross
+
+**Year:** 2025
+
+**Purchaser:** Jill Ross
+
+**Material(s):** Mixed Hard Wood
+
+Chrismas gift from Jill Ross, 2025
+
+
+# Brazil Nativity
+
+![](photos/Nativity_- 62.jpeg)
+
+\
+
+**Origin:** Porto Legre, Brazil
+
+**Year:** August 2025
+
+**Purchaser:** Denise
+
+**Material(s):** Wood and Glass
+
+Purchased on a trip with Caroline and Mom and Dad following her internship, August 2025
+
+
+# Alaska Nativity from Caroline and Tomas
+
+![](photos/Nativity_- 63.jpeg)
+
+\
+
+**Origin:** Alaska
+
+**Year:** 2026
+
+**Purchaser:** Caroline and Tomas
+
+**Material(s):** Resin
+
+Purchased on their honeymoon cruise
+
+
+# Thousand Islands Nativity
+
+![](photos/Nativity_- 64.jpeg)
+
+\
+
+**Origin:** Thousand Islands, New York
+
+**Year:** September 2025
+
+**Purchaser:** Denise
+
+**Material(s):** Fired Clay
+
+Purchased on a trip with Daniel to the Thousand Islands
+
+
+# Malaysia Nativity
+
+![](photos/Nativity_- 65.jpeg)
+
+\
+
+**Origin:** Panang Malaysia
+
+**Year:** 2026
+
+**Purchaser:** Daniel and Denise
+
+**Material(s):** Resin
+
+Purchased on a cruise to south east asia in December 2026
+
+
+# Thailand Nativity
+
+![](photos/Nativity_- 66.jpeg)
+
+\
+
+**Origin:** Thailand
+
+**Year:** 2026
+
+**Purchaser:** Denise
+
+**Material(s):** Mixed Metals
+
+Purchased from deseret book after a cruise that included Thailand
+
+
 # Missing Data Summary
 
-- Nativity 20: Missing Name
-- Nativity 20: Missing Origin
-- Nativity 20: Missing Year
-- Nativity 20: Missing Purchaser
-- Nativity 20: Missing Materials
+- No missing data found.
