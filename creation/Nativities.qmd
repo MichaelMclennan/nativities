@@ -957,23 +957,6 @@ Christmas gift from Grandma Reeder the first year we were married
 Purchased for Emma to play with
 
 
-# TEST
-
-![](photos/Nativity_- 56.jpeg)
-
-\
-
-**Origin:** TEST
-
-**Year:** TEST
-
-**Purchaser:** TEST
-
-**Material(s):** TEST
-
-TEST
-
-
 # Missing Data Summary
 
 - Nativity 20: Missing Name
